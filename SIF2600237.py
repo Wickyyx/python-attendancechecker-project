@@ -21,7 +21,7 @@ def get_non_negative_int(prompt: str) -> int:
         try:
             number = int(raw_value)
             if number < 0:
-                print("Please enter a non-negative whole number.")
+                print("Please enter A non-negative whole number.")
                 continue
             return number
         except ValueError:
